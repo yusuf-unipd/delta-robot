@@ -1,0 +1,12 @@
+# The editable SOLIDWORKS files stay private
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.sldprt
+*.sldasm
+*.slddrw
+~$*
+
+# Windows
+Thumbs.db
+desktop.ini
