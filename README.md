@@ -7,7 +7,7 @@ It has 22 different parts, 120 in the full assembly, with a 27-step exploded vie
 
 **© 2026 Youssef Mohamed ([yusuf-unipd](https://github.com/yusuf-unipd)). For educational use, no commercial use. See [License](#license).**
 
-| | |
+| Key figure | Value |
 |---|---|
 | Work area | Ø290 × 100 mm |
 | Drive | 3 × NEMA 17 stepper motors with 5.18:1 planetary gearboxes |
